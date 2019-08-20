@@ -56,7 +56,16 @@ This mod does make some changes to vanilla. Most are fairly simple things like a
 * [Cybernetic Organism and Neural Network](https://steamcommunity.com/sharedfiles/filedetails/?id=1767214408): The various brain implants count as Brain Chips for the purposes of mental breaks and shutdowns.
 * [EPOE](https://steamcommunity.com/sharedfiles/filedetails/?id=725956940) and [RBSE](https://steamcommunity.com/sharedfiles/filedetails/?id=850429707): Brain implants count as Brain Chips, and the respective mod's techs are required to research the production of Archotech Limbs.
 * [Harvest Everything!](https://steamcommunity.com/sharedfiles/filedetails/?id=1500981707) is required for the Flesh Printer to print limbs.
-* Medieval Times: allows producing the spacer-tech items which were not craftable by other means, including the Eternity Forge itself.
+* [JecsTools](https://steamcommunity.com/workshop/filedetails/?id=932008009): The Hardlight Blade becomes an activatable sword.
+* [Medieval Times](https://steamcommunity.com/sharedfiles/filedetails/?id=732569232): allows producing the spacer-tech items which were not craftable by other means, including the Eternity Forge itself.
+* [Militaires Sans Frontieres](https://steamcommunity.com/sharedfiles/filedetails/?id=1611200179): Allows crafting Maxi-Cola with nanites.
+* [Misc. Robots](https://steamcommunity.com/workshop/filedetails/?id=724602224): Allows building Hauler and Cleaner robots with the appropriate research.
+* [More Vanilla Turrets](https://steamcommunity.com/sharedfiles/filedetails/?id=1478936958), [Weapon Tech](https://steamcommunity.com/sharedfiles/filedetails/?id=1542854752), [TE Turret Extensions](https://steamcommunity.com/workshop/filedetails/?id=1496122245): All auto-turrets require AI Persona Fragments to construct, and with the last mod can be constructed with Shackled AI Persona Cores to gain manual targeting ability.
+* [RePower](https://steamcommunity.com/workshop/filedetails/?id=1503118650): Benches and other appropriate buildings in this mod have idle states with it active.
+* [Sparkling Worlds Addon - Events](https://steamcommunity.com/sharedfiles/filedetails/?id=1280211279): you can reprogram or shackle malicious AI cores at the AI Programming Bench. 
 
 ## Other Recommended Mods
 * [Omni Core Drill](https://steamcommunity.com/sharedfiles/filedetails/?id=1089876213): to guarantee you don't run out of resources before you can set up Asteroid Miners.
+
+## Likely Incompatible
+* Sparkling Worlds Core: a lot of feature overlap. The Defs probably don't conflict but there's no reason to use this mod with that one or vice versa.

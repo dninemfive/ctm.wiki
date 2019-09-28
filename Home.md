@@ -69,4 +69,4 @@ This mod does make some changes to vanilla. Most are fairly simple things like a
 * [ResearchPal](https://steamcommunity.com/sharedfiles/filedetails/?id=946390822) (or another tech auto-sorter): Makes the tech tree prettier. I did organize AA's research tree to the best of my ability but it's still somewhat unclear and doesn't look perfect.
 
 ## Likely Incompatible
-* Sparkling Worlds Core: a lot of feature overlap. The Defs probably don't conflict but there's no reason to use this mod with that one or vice versa.
+* [Sparkling Worlds Core](https://steamcommunity.com/sharedfiles/filedetails/?id=1195241161)/[Full Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1123043922): a lot of feature overlap. The Defs probably don't conflict but there's no reason to use this mod with that one or vice versa.
